@@ -30,4 +30,5 @@ Some systems might have reasons to use a modified polling frequency or have a cu
       ```
 
       Note 1: make sure to set the entity_id to match the naming used for your system.
+
       Note 2: you only need to set one entity_id and it does not matter which DAB Pumps entity is chosen. A trigger to update one entity will result in update of all DAB Pumps entities. 
